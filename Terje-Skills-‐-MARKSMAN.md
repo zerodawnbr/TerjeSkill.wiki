@@ -4,542 +4,168 @@
 
 ![Mod Banner](https://github.com/zerodawnbr/TerjeSkill/blob/main/images/shooter.png)
 
-> Master the art of firearms.
+> Master the art of firearms and become the ultimate apex predator.
 
-The **MARKSMAN** skill tree was created to represent a survivor's progression in the use of firearms.
+The **MARKSMAN** skill tree was created to represent a survivor's absolute progression in the use of long-range firearms and stealth tactics. Accuracy, breath control, invisibility, and lethal damage transform an ordinary survivor into a true combat ghost.
 
-Accuracy, control, speed, and experience transform an ordinary survivor into a true combat specialist.
+⚠️ **THE MARKSMAN'S BURDEN (Exclusive Path)**
+By default, walking the path of the Sniper is a point of no return. Purchasing the first Marksman skill will **wipe and lock all other survival skill trees**. In return, the Marksman gains unparalleled lethality and learns to use the wilderness to their advantage (crafting bushcraft items using camouflage expertise).
 
 ---
 
 # 🎯 Skills
 
-The MARKSMAN tree contains **10 skills**, each representing a different aspect of firearms mastery.
+The MARKSMAN tree contains **10 unique skills**, each representing a different aspect of sniper mastery.
 
 | #  | Skill                        | Description                                                                                          |
 | -- | ---------------------------- | ---------------------------------------------------------------------------------------------------- |
-| 1  | 🎯 **Basic Marksmanship**    | Improves basic weapon control and reduces shot dispersion.                                           |
-| 2  | 👁️ **Steady Aim**           | Provides a steadier aim and reduces stamina consumption while aiming.                                |
-| 3  | 🔭 **Precision Shooting**    | Improves shot accuracy and reduces weapon recoil.                                                    |
-| 4  | ⚡ **Quick Reload**           | Reduces the time required to reload a weapon.                                                        |
-| 5  | 🔄 **Tactical Reload**       | Allows faster magazine changes when the previous magazine still contains ammunition.                 |
-| 6  | 🕊️ **Fast Weapon Handling** | Increases the speed of switching between weapons and other items.                                    |
-| 7  | 🫁 **Controlled Breathing**  | Reduces weapon sway and keeps the aim more stable during prolonged aiming.                           |
-| 8  | 🔥 **Recoil Control**        | Improves recoil control during automatic fire and rapid shots.                                       |
-| 9  | 🎯 **Deadeye**               | Significantly increases accuracy against long-range targets.                                         |
-| 10 | ☠️ **Weapons Master**        | Complete mastery of firearms, providing maximum efficiency in aiming, reloading, and recoil control. |
+| 1  | 👁️ **Steady Aim**            | Reduces weapon sway, providing a much steadier aim.                                                  |
+| 2  | 🫁 **Controlled Breathing**  | Significantly reduces stamina consumption while holding breath through a scope.                      |
+| 3  | 🔥 **Recoil Control**        | Improves weapon handling by reducing the recoil impact after each shot.                              |
+| 4  | 🦅 **Eagle Eye**             | Enhances focus and awareness, allowing better target tracking at distances.                          |
+| 5  | ⚡ **Quick Reload**           | Reduces the time required to reload rifles and magazines.                                            |
+| 6  | 🌿 **Ghillie Master**        | Grants true invisibility against AI and zero noise movement when wearing Ghillie suits. Unlocks bushcrafting. |
+| 7  | 💀 **Headhunter**            | Applies a massive damage multiplier to headshots.                                                    |
+| 8  | 🛡️ **Piercing Shot**         | Bullets ignore target armor, transferring maximum health damage upon impact.                         |
+| 9  | 🧘 **Calm Mind**             | High resistance to shock damage when aiming down sights, preventing you from dropping your weapon.   |
+| 10 | ☠️ **Deadshot**              | A lethal opening attack. Deals catastrophic damage if the target is at full health.                  |
 
 ---
 
 # 📈 Progression
 
 Each skill has **5 progression levels**.
+Players gain experience through actual combat: landing shots, securing kills, and mastering the distance.
 
-Players gain experience through the use of firearms and combat-related activities.
+    Level 1 → Level 2 → Level 3 → Level 4 → Level 5 (MAX)
 
-```text
-Level 1 → Level 2 → Level 3 → Level 4 → Level 5
-```
-
-The maximum level represents complete mastery of that skill.
+The maximum level represents complete mastery of that skill, unlocking its full multiplier in the server settings.
 
 ---
 
-# 🎯 1. Basic Marksmanship
+# 👁️ 1. Steady Aim
+> The first rule of sniping is a steady hand.
 
-> The first step toward mastering a firearm.
+Improves basic weapon control and drastically reduces shot dispersion and weapon sway while aiming.
 
-Improves basic weapon control and reduces shot dispersion while firing.
+# 🫁 2. Controlled Breathing
+> A good marksman knows how to freeze time.
 
-### 📈 Progression
+Reduces stamina consumption while the player holds their breath, allowing for prolonged overwatch without exhaustion.
 
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    25% |
+# 🔥 3. Recoil Control
+> Recoil is the enemy of follow-up shots.
 
-### 🎯 Effect
+An experienced marksman can quickly recover their aim after each shot, reducing the visual kick of the weapon.
 
-**Reduced weapon dispersion.**
+# 🦅 4. Eagle Eye
+> Seeing the enemy before they see you.
 
-The higher the level, the tighter the shot grouping and the more consistent the weapon becomes.
+Improves visual tracking and tactical awareness, ensuring that distant targets are easier to acquire.
 
----
-
-# 👁️ 2. Steady Aim
-
-> A good marksman knows how to control their breathing and keep the weapon steady.
-
-Reduces stamina consumption while the player remains aiming.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |    10% |
-| 2     |    20% |
-| 3     |    30% |
-| 4     |    40% |
-| 5     |    50% |
-
-### 💨 Effect
-
-**Reduced stamina consumption while aiming.**
-
-At maximum level, maintaining an aimed position for long periods becomes much less exhausting.
-
----
-
-# 🔭 3. Precision Shooting
-
-> Advanced weapon knowledge allows a survivor to make much more accurate shots.
-
-Improves shot accuracy and reduces the impact of recoil.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    25% |
-
-### 🎯 Effect
-
-**Increased accuracy and recoil control.**
-
-The higher the level, the more accurate the shots become and the less noticeable the recoil is.
-
----
-
-# ⚡ 4. Quick Reload
-
+# ⚡ 5. Quick Reload
 > In combat, a few seconds can determine who lives and who dies.
 
-Reduces the time required to reload a weapon.
+Increases the speed at which the survivor reloads their weapon and manages magazines.
 
-### 📈 Progression
+# 🌿 6. Ghillie Master
+> Become one with the forest.
 
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    25% |
+When wearing a Ghillie Suit (or parts), the sniper becomes undetectable. 
+* **Invisibility:** AI (Zombies and Animals) will completely ignore you if you are crouching or prone.
+* **Ghost Steps:** Completely silences your movement noise.
+* **Bushcrafting:** Compensating for the loss of the Survival tree, this skill allows the sniper to craft wilderness items (Bows, Knives, Torches) with perfect durability.
 
-### ⚡ Effect
+# 💀 7. Headhunter
+> One shot, one kill.
 
-**Reduced reload time.**
+Applies a devastating bonus damage multiplier specifically calculated when the projectile hits the target's head.
 
-At maximum level, the player can get their weapon back into action much faster.
+# 🛡️ 8. Piercing Shot
+> No vest can stop a perfect caliber.
 
----
+Advanced ballistic knowledge allows the survivor's shots to penetrate armor, applying a calculated percentage of direct health damage to the target.
 
-# 🔄 5. Tactical Reload
+# 🧘 9. Calm Mind
+> Under fire, a sniper never flinches.
 
-> An experienced operator does not waste ammunition.
+Reduces the amount of shock damage received while aiming, ensuring the sniper doesn't pass out instantly from a counter-attack.
 
-When the magazine still contains ammunition, the survivor can perform a much faster magazine change.
+# ☠️ 10. Deadshot
+> The final stage of evolution. The opening shot is always lethal.
 
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |    10% |
-| 2     |    20% |
-| 3     |    30% |
-| 4     |    40% |
-| 5     |    50% |
-
-### 🔄 Effect
-
-**Increased magazine swap speed.**
-
-This skill is especially useful when the player needs to change magazines quickly during combat.
+The sniper's first strike is catastrophic. If the target is at nearly full health (above 95%), the shot receives a massive damage multiplier, usually resulting in an instant drop against players and apex predators (Bears/Wolves).
 
 ---
 
-# 🕊️ 6. Fast Weapon Handling
+# 🎯 XP Gain & Progression
 
-> Survival also means knowing how to quickly switch between the tools available to you.
+Experience for the MARKSMAN skill tree is earned purely through lethality and precision.
 
-Increases the speed of switching between weapons and other items.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    25% |
-
-### ⚡ Effect
-
-**Increased weapon handling speed.**
-
-The higher the level, the less time is required to equip a new weapon or item.
-
----
-
-# 🫁 7. Controlled Breathing
-
-> A true marksman knows that accuracy begins with control.
-
-Reduces weapon sway while the player remains aiming for extended periods.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |    10% |
-| 2     |    20% |
-| 3     |    30% |
-| 4     |    40% |
-| 5     |    50% |
-
-### 🫁 Effect
-
-**Reduced weapon sway.**
-
-This skill is especially important for players using rifles and engaging targets at long range.
-
----
-
-# 🔥 8. Recoil Control
-
-> Recoil is the enemy of accuracy.
-
-An experienced marksman can quickly recover their aim after each shot.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    25% |
-
-### 🔥 Effect
-
-**Reduced weapon recoil.**
-
-This skill becomes especially important during automatic fire and rapid shooting sequences.
-
----
-
-# 🎯 9. Deadeye
-
-> Once the survivor masters the weapon, they begin to master the distance.
-
-Significantly increases shot accuracy against distant targets.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    30% |
-
-### 🎯 Effect
-
-**Increased long-range accuracy.**
-
-At maximum level, the player becomes extremely effective in long-range combat.
-
----
-
-# ☠️ 10. Weapons Master
-
-> The final stage of evolution.
-
-The survivor completely masters firearms, combining accuracy, reload speed, recoil control, and weapon handling.
-
-### 📈 Progression
-
-| Level | Effect |
-| ----- | -----: |
-| 1     |     5% |
-| 2     |    10% |
-| 3     |    15% |
-| 4     |    20% |
-| 5     |    30% |
-
-### ☠️ Effect
-
-**Overall firearms mastery.**
-
-At maximum level, the player reaches the highest level of efficiency in:
-
-* 🎯 Accuracy
-* 🔥 Recoil control
-* ⚡ Reload speed
-* 🔄 Magazine changes
-* 🕊️ Weapon handling
-* 🫁 Aim stability
-
----
-
-# 🎯 XP Gain
-
-Experience for the MARKSMAN skill tree is earned through actions related to the use of firearms.
-
-## 🔫 Firing a Weapon
-
-> Practice makes perfect.
-
-Each shot fired from a firearm can grant a small amount of XP.
-
-```text
-MarksmanShootExpGain = 1
-```
-
----
-
-## 🎯 Hitting a Target
-
-> A shot that finds its target is worth more than ten missed shots.
-
-Hitting a player or creature can grant additional XP.
-
-```text
-MarksmanHitExpGain = 2
-```
-
----
-
-## 💀 Killing an Enemy
-
+## 💀 Securing Kills
 > Real combat is where knowledge is put to the test.
 
-Killing an enemy can grant a larger amount of experience.
+Killing enemies grants the bulk of your experience. Server owners can configure different XP values for Players, Infected, and Animals.
 
-```text
-MarksmanKillExpGain = 25
-```
-
----
-
-## 🎯 Headshot
-
+## 🎯 Headshot Mastery
 > A true marksman knows where to aim.
 
-A kill performed with a headshot can receive an XP multiplier.
+A kill performed with a headshot multiplies the base XP gained.
+*Example: Base Kill (50 XP) × Headshot Modifier (1.5) = 75 XP*
 
-```text
-MarksmanHeadshotExpModifier = 1.5
-```
-
-### Example
-
-```text
-Normal Kill:
-
-25 XP
-
-Headshot:
-
-25 × 1.5 = 37.5 XP
-```
-
----
-
-## 🔄 Reloading During Combat
-
-> Reloading under pressure takes practice.
-
-Performing a reload can grant a small amount of XP.
-
-```text
-MarksmanReloadExpGain = 1
-```
-
----
-
-## 🔭 Long-Range Kill
-
+## 🔭 Long-Range Kills
 > The greater the distance, the greater the challenge.
 
-Kills performed at long range can receive an additional XP bonus.
-
-```text
-MarksmanLongRangeExpModifier = 2.0
-```
-
-### Example
-
-```text
-Normal Kill:
-
-25 XP
-
-Long-Range Kill:
-
-25 × 2.0 = 50 XP
-```
+Kills performed beyond a specific distance threshold (e.g., 100 meters) grant a flat bonus of experience on top of the kill.
 
 ---
 
-# 🛡️ XP Abuse Protection
+# ⚙️ Server Configuration (Skills.cfg)
 
-The system should include mechanisms to prevent players from abusing progression through repetitive actions or artificial farming.
+The MARKSMAN mod is fully customizable. Upon starting the server, a new section will be generated inside your `Skills.cfg` profile file. Server owners have absolute control over the exclusivity of the tree, the XP rates, and the mathematical balance of every single perk.
 
-## 📏 Minimum Distance
+## 👑 Marksman Core
 
-The target must be at a minimum distance for certain combat actions to generate XP.
+| Parameter | Default | Description |
+| :--- | :---: | :--- |
+| `Skills.MarksmanIsExclusive` | `true` | If true, purchasing a Marksman perk will trigger a UI warning and wipe/block all other skill trees (Survival, Hunting, etc). Set to `0` to allow multi-classing. |
 
-```text
-MarksmanMinimumTargetDistance = 50
-```
+## 📈 Marksman Experience
 
----
+| Parameter | Default | Description |
+| :--- | :---: | :--- |
+| `Skills.MarksmanKillSurvivorExp` | `50` | Experience gained when killing a player with a projectile. |
+| `Skills.MarksmanKillInfectedExp` | `10` | Experience gained when killing an infected with a projectile. |
+| `Skills.MarksmanKillAnimalExp` | `15` | Experience gained when killing an animal with a projectile. |
+| `Skills.MarksmanHeadshotExpMod` | `1.5` | XP multiplier for securing a headshot kill. |
+| `Skills.MarksmanLongShotDistMin` | `100.0` | Minimum distance (in meters) to trigger the Long Shot bonus. |
+| `Skills.MarksmanLongShotExp` | `25` | Flat bonus experience awarded for a Long Shot. |
 
-## ⏱️ XP Cooldown
+## ⚖️ Marksman Balance (The 10 Perks)
 
-Prevents players from generating unlimited XP through repetitive actions.
-
-```text
-MarksmanExperienceCooldown = 5
-```
-
----
-
-## ⏱️ Same Victim Cooldown
-
-Prevents players from repeatedly farming the same target to level up quickly.
-
-```text
-MarksmanSameVictimExperienceCooldown = 300
-```
-
-This represents:
-
-```text
-300 seconds = 5 minutes
-```
-
----
-
-# 📊 XP Gain Summary
-
-| Action             |      XP |
-| ------------------ | ------: |
-| 🔫 Fire a weapon   |    1 XP |
-| 🎯 Hit a target    |    2 XP |
-| 💀 Kill an enemy   |   25 XP |
-| 🎯 Headshot        | 37.5 XP |
-| 🔭 Long-range kill |   50 XP |
-| 🔄 Reload          |    1 XP |
-
----
-
-# 🏆 Survivor Progression
-
-The natural way to level up MARKSMAN is through gameplay itself.
-
-```text
-🔫 Practice with firearms
-
-        ↓
-
-🎯 Land your shots
-
-        ↓
-
-💀 Eliminate enemies
-
-        ↓
-
-🎯 Aim for headshots
-
-        ↓
-
-🔭 Master long-range combat
-
-        ↓
-
-🔄 Master reloads
-
-        ↓
-
-⚡ Master different weapons
-
-        ↓
-
-☠️ WEAPONS MASTER
-```
-
-> **The more you use your weapon, the better you become with it.**
-
----
-
-# ⚙️ Configuration
-
-The parameters below represent the planned structure for the future skill configuration file.
-
-> **Note:** The parameters below are an initial design proposal and have not yet been implemented.
-
-## 🎯 Marksman Experience
-
-| Parameter                      | Value | Description                                 |
-| ------------------------------ | ----: | ------------------------------------------- |
-| `MarksmanShootExpGain`         |   `1` | Experience gained when firing a weapon.     |
-| `MarksmanHitExpGain`           |   `2` | Experience gained when hitting a target.    |
-| `MarksmanKillExpGain`          |  `25` | Experience gained when killing an enemy.    |
-| `MarksmanReloadExpGain`        |   `1` | Experience gained when performing a reload. |
-| `MarksmanHeadshotExpModifier`  | `1.5` | XP multiplier for headshots.                |
-| `MarksmanLongRangeExpModifier` | `2.0` | XP multiplier for long-range kills.         |
-
----
-
-## ⚖️ Marksman Balance
-
-| Parameter                              | Value | Description                                                          |
-| -------------------------------------- | ----: | -------------------------------------------------------------------- |
-| `MarksmanMinimumTargetDistance`        |  `50` | Minimum distance required for certain combat actions to generate XP. |
-| `MarksmanExperienceCooldown`           |   `5` | Minimum time between actions that grant XP.                          |
-| `MarksmanSameVictimExperienceCooldown` | `300` | Time before the same victim can generate XP again.                   |
+| Parameter | Default | Description |
+| :--- | :---: | :--- |
+| `Skills.MarksmanSteadyAimSwayMod` | `0.5` | Weapon sway reduction multiplier (Steady Aim). |
+| `Skills.MarksmanBreathStaminaMod` | `0.25` | Stamina consumption reduction when holding breath. |
+| `Skills.MarksmanRecoilMod` | `0.5` | Weapon recoil reduction multiplier. |
+| `Skills.MarksmanReloadSpeedMod` | `1.2` | Reload animation speed multiplier (Quick Reload). |
+| `Skills.MarksmanGhillieVisibilityMod`| `0.8` | Visibility and Noise reduction modifier when wearing Ghillie. |
+| `Skills.MarksmanHeadhunterDmg` | `1.5` | Damage multiplier applied specifically to headshots. |
+| `Skills.MarksmanPiercingDmg` | `0.5` | Bonus damage multiplier that bypasses armor. |
+| `Skills.MarksmanCalmMindShockResist` | `0.5` | Shock resistance multiplier while aiming down sights. |
+| `Skills.MarksmanDeadshotDmg` | `2.0` | Massive damage multiplier applied on the very first hit. |
+| `Skills.MarksmanDeadshotHpMin` | `0.95` | Target's minimum HP required (95%) to trigger Deadshot. |
 
 ---
 
 # 🧠 Skill Philosophy
 
-The MARKSMAN skill tree was designed to reward the player through **practical experience**.
-
-The goal is not simply to increase character attributes, but to create progression that makes sense within a survival environment:
-
-> **The player starts with no experience.**
-
-> **They learn to control their weapon.**
-
-> **They learn to aim.**
-
-> **They learn to reload.**
-
-> **They learn to control recoil.**
-
-> **They learn to fight at range.**
-
-> **And finally, they become a master of firearms.**
-
----
-
-# ☠️ MARKSMAN
-
 > **"The weapon does not make the marksman. Experience does."**
 
+The MARKSMAN skill tree was designed to reward the player through **practical, lethal experience**. The goal is not simply to increase character attributes, but to create a hardcore progression path that forces the player to make a choice: lose the comfort of standard survival skills, and become the apex predator of the server.
+
 🎯 **Train.**
+
 🔥 **Fight.**
+
 ☠️ **Master.**
