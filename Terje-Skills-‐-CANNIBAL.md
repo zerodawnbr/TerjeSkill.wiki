@@ -1,5 +1,10 @@
 <p align="center"> <img src="https://github.com/zerodawnbr/zerodawntoolbox/blob/main/imgs/banner.jpg" alt="Zero Dawn Banner"> </p>
 
+![badge1](https://img.shields.io/badge/DayZ-CANNIBAL-darkred?style=for-the-badge&logo=steam)
+![badge2](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+![badge3](https://img.shields.io/badge/Status-UNDER%20DEVELOPMENT-darkred?style=for-the-badge)
+![badge4](https://img.shields.io/badge/Made%20By-ZeroDawnBR-orange?style=for-the-badge)
+
 # 💀 Skill Tree: CANNIBAL
 
 > *Survive by consuming your own kind.*
