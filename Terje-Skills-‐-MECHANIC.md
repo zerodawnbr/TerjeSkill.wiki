@@ -12,7 +12,7 @@
 >
 > An experienced mechanic can keep vehicles operational even in extreme conditions, restoring components, tires, doors, fuel, and the cooling system.
 
-<p align="center"> <img src="URL_DA_IMAGEM_DAS_SKILLS_AQUI" alt="Skills Mechanic"> </p>
+![Mod Banner](https://github.com/zerodawnbr/TerjeSkill/blob/main/images/b8a37255-5007-4fb4-a7c6-94c97625f079.png)
   
 ## 🛠️ PERKS
 
